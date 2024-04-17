@@ -21,7 +21,7 @@ XR Origin을 직접 세팅하고 싶다면, `Samples/XR Interaction Toolkit/2.5.
 
 
 ## 컴포넌트
-![image](https://github.com/LazoYoung/EcoDiver/assets/9482578/5c1ce1f5-73bd-4a9b-9d62-c208e136371f)
+![image](https://github.com/LazoYoung/EcoDiver/assets/9482578/0335ac8d-8ced-4c03-957b-e1a656689831)
 ![image](https://github.com/LazoYoung/EcoDiver/assets/9482578/96b1dadf-7654-4e4a-8ef7-a2be12da906a)
 
 XR Origin을 선택하고 화면 우측의 Inspector 창을 보자. 아래 나열된 컴포넌트가 전부 설정되었는지 확인할 것.
