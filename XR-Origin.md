@@ -1,7 +1,9 @@
 ## XR Origin
 HMD를 기준으로 VR 플레이어의 시점을 정의하며 메인 캐릭터에 대응하는 핵심 오브젝트.
 
-프로젝트에 XR Interaction Toolkit + Starter Asset이 설치되어 있어야 사용할 수 있다.
+XR Interaction Toolkit과 Starter Asset이 설치되어 있어야 사용가능.
+
+플레이어 제어 스크립트는 반드시 XR Origin 오브젝트에 부착하자.
 
 ## 세팅
 `Art/Prefab/XR Interaction Setup.prefab` 파일을 에디터 화면에 끌어다 놓으면 사전에 세팅된 프리팹을 불러올 수 있다.
