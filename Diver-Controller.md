@@ -1,7 +1,7 @@
 ## 스크립트 개요
 손 동작으로 수영모션을 인식하고 수중 물리엔진을 구현한다.
 
-파일 위치: `Assets/Script/Interaction/DiverController.cs`
+파일 위치: `Assets/Script/Interaction`/`DiverController.cs`
 
 ## 초기 세팅
 1. 새로운 Scene을 추가하면 [[XR Origin]]과 함께 해당 스크립트를 추가해야 한다.
