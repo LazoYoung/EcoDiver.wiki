@@ -16,6 +16,6 @@ XR Origin을 직접 세팅하고 싶다면, `Samples/XR Interaction Toolkit/2.5.
   - XR Interaction Manager: 컨트롤러 상호작용 제어
   - EventSystem: VR 이벤트 제어
   - **XR Origin: 플레이어 캐릭터에 대응하는 개체**
-    - Diver Controller: 수중 물리엔진을 적용하는 스크립트
+    - [[Diver Controller]]: 수중 물리엔진을 적용하는 스크립트
     - Rigidbody: 캐릭터에 힘과 질량을 부여하는 강체
     - Capsule Collider: 캐릭터 충돌 경계선
