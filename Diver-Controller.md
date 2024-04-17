@@ -38,3 +38,7 @@
 ### Experiment
 - Verbose: 디버깅 메시지 출력
 - Force Underwater: 물 밖에서도 수영할 수 있도록 처리
+
+
+## 스크립트 한계
+- XR Device Simulator 호환 X
