@@ -3,7 +3,7 @@
 ## 개발자 전용
 - 초기 설정
   - [[XR Origin]]
-  - [[DiverController]]
+  - [[Diver Controller]]
 
 ## 사용자 도움말
 WIP
