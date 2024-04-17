@@ -42,3 +42,4 @@
 
 ## 스크립트 한계
 - XR Device Simulator 호환 X
+  - 요청한다면 구현해볼 수 있음
