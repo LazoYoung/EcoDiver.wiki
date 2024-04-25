@@ -16,8 +16,6 @@
 ## 스크립트 튜닝
 ![image](https://github.com/LazoYoung/EcoDiver/assets/9482578/c91fddbe-7014-42e9-973b-31a73447f978)
 
-~~사실 마우스를 올려보면 도움말을 볼 수 있지만 익명의 요청으로 다시 정리하였다~~ 
-
 ### Components
 - Input: (필수) XR 컨트롤러 입력 소스. `InputController` 스크립트를 선택하자
 - Forward device: (필수) 플레이어의 정면을 알려주는 소스. `Main Camera`를 선택하자
