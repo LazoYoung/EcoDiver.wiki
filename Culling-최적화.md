@@ -3,7 +3,20 @@ Culling 최적화는 플레이어의 시야를 벗어나는 오브젝트 전체�
 시야에서 벗어난 개체는 비활성화되어 렌더링되지 않으며, 컴퓨팅 자원을 일시 반납한다.
 
 ## 사용법 / Usage
-WIP
+### Culling Target
+![image](https://github.com/LazoYoung/EcoDiver/assets/9482578/6daa36aa-10f1-43cc-b970-e462c244d7ce)
+![image](https://github.com/LazoYoung/EcoDiver/assets/9482578/0cc0d48b-2659-4f01-afe4-93984011cd10)
+
+1. 최적화 기법을 적용할 오브젝트를 모아서 하나의 부모에 묶는다
+2. 해당 부모 오브젝트에 `CullingTarget` 컴포넌트를 추가한다 (본 예시의 경우 `Rock`)
+
+### Culling Optimizer
+![image](https://github.com/LazoYoung/EcoDiver/assets/9482578/2613eec8-a673-41fd-a54f-5d7363d55d6a)
+![image](https://github.com/LazoYoung/EcoDiver/assets/9482578/dda2922d-d17e-4416-ab1e-87e2bc3abefd)
+
+1. 빈 오브젝트를 만든다 (본 예시의 경우 `Misc > Culling`)
+2. `CullingOptimizer` 컴포넌트를 추가한다
+3. 이전 단계에서 추가했던 `CullingTarget`을 `Targets` 항목에 등록한다. (+ 버튼)
 
 ## 주의사항 / Caveat
 Culling 대상 오브젝트를 판별하는 연산은 오브젝트 수에 비례한다. <br>
