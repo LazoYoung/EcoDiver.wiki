@@ -20,6 +20,10 @@ Culling 최적화는 플레이어의 시야를 벗어나는 오브젝트 전체�
 3. 플레이어 시점 카메라를 `Camera` 항목에 추가한다
 4. 이전 단계에 추가했던 `CullingTarget`을 `Targets` 항목에 등록한다. (+ 버튼)
 
+> 게임을 시작하면 최적화 대상이 되는 오브젝트 갯수가 콘솔 화면에 표기된다.
+
+![image](https://github.com/LazoYoung/EcoDiver/assets/9482578/9c8abd87-dbdc-4808-b34f-1aa8bbcd3cdf)
+
 ## 주의사항 / Caveat
 Culling 대상 오브젝트를 판별하는 연산은 오브젝트 수에 비례한다. <br>
 플레이어가 시야를 회전할 때 오브젝트가 깜빡거리는 현상을 제거하기 위해 연산 주기도 짧아야 한다. <br>
@@ -43,4 +47,5 @@ Culling 대상 오브젝트를 판별하는 연산은 오브젝트 수에 비례
 ![image](https://github.com/LazoYoung/EcoDiver/assets/9482578/e377167a-a7bd-426e-9c79-39d151d2a52d)
 
 ### 해결책
-본 문제에 대응하고자 CullingOptimizer v2 스크립트를 개발중
+- 최적화가 불필요하거나 자식 오브젝트가 너무 많은 경우 CullingTarget에서 배제시킨다
+- 근본적인 해결책을 위해 CullingOptimizer v2 스크립트를 개발중
