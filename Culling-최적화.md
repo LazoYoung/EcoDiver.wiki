@@ -5,24 +5,26 @@ Culling 최적화는 플레이어의 시야를 벗어나는 오브젝트 전체�
 
 ## 사용법 / Usage
 ### Culling Target
-![image](https://github.com/LazoYoung/EcoDiver/assets/9482578/6daa36aa-10f1-43cc-b970-e462c244d7ce)
-![image](https://github.com/LazoYoung/EcoDiver/assets/9482578/0cc0d48b-2659-4f01-afe4-93984011cd10)
-
 1. 최적화 기법을 적용할 오브젝트를 모아서 하나의 부모에 묶는다
 2. 해당 부모 오브젝트에 `CullingTarget` 컴포넌트를 추가한다 (본 예시의 경우 `Rock`)
 
-### Culling Optimizer
-![image](https://github.com/LazoYoung/EcoDiver/assets/9482578/2613eec8-a673-41fd-a54f-5d7363d55d6a)
-![image](https://github.com/LazoYoung/EcoDiver/assets/9482578/dda2922d-d17e-4416-ab1e-87e2bc3abefd)
+![image](https://github.com/LazoYoung/EcoDiver/assets/9482578/6daa36aa-10f1-43cc-b970-e462c244d7ce)
+![image](https://github.com/LazoYoung/EcoDiver/assets/9482578/0cc0d48b-2659-4f01-afe4-93984011cd10)
 
+### Culling Optimizer
 1. 빈 오브젝트를 만든다 (본 예시의 경우 `Misc > Culling`)
 2. `CullingOptimizer` 컴포넌트를 추가한다
 3. 플레이어 시점 카메라를 `Camera` 항목에 추가한다
 4. 이전 단계에 추가했던 `CullingTarget`을 `Targets` 항목에 등록한다. (+ 버튼)
 
+![image](https://github.com/LazoYoung/EcoDiver/assets/9482578/7ccb7135-89d0-49e6-9c41-213d36a7672c)
+![image](https://github.com/LazoYoung/EcoDiver/assets/9482578/dda2922d-d17e-4416-ab1e-87e2bc3abefd)
+
 > 게임을 시작하면 최적화 대상 오브젝트(BoundingSphere) 갯수가 콘솔 화면에 표기된다.
 
 ![image](https://github.com/LazoYoung/EcoDiver/assets/9482578/9c8abd87-dbdc-4808-b34f-1aa8bbcd3cdf)
+
+> 오브젝트 렌더링 거리제한은 `Rendering Distance`에서 설정 가능하다.
 
 > `Display Markers` 옵션을 체크하면 오브젝트 Culling 여부를 육안으로 확인할 수 있다.
 
