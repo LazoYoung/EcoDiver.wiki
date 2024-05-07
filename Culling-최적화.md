@@ -41,3 +41,6 @@ Culling 대상 오브젝트를 판별하는 연산은 오브젝트 수에 비례
 - 평균 44 fps
 
 ![image](https://github.com/LazoYoung/EcoDiver/assets/9482578/e377167a-a7bd-426e-9c79-39d151d2a52d)
+
+### 해결책
+본 문제에 대응하고자 CullingOptimizer v2 스크립트를 개발중
