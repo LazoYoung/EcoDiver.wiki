@@ -1,0 +1,28 @@
+## 개요 / Abstract
+Culling 최적화는 플레이어의 시야를 벗어나는 오브젝트 전체를 최적화하는 기법이다.
+시야에서 벗어난 개체는 비활성화되어 렌더링되지 않으며, 컴퓨팅 자원을 일시 반납한다.
+
+## 사용법 / Usage
+WIP
+
+## 주의사항 / Caveat
+Culling 대상 오브젝트를 판별하는 연산은 오브젝트 수에 비례한다. <br>
+플레이어가 시야를 회전할 때 오브젝트가 깜빡거리는 현상을 제거하기 위해 연산 주기도 짧아야 한다. <br>
+너무 많은 개체를 한꺼번에 최적화하면 Culling으로 얻는 프레임 향상보다 연산비용이 높아지고  <br>
+성능이 도리어 나빠지는 결과를 초래한다.
+
+### 최적화 미적용
+- 평균 54 fps
+
+![image](https://github.com/LazoYoung/EcoDiver/assets/9482578/a3aa244d-b830-4dec-86c2-d66e10fd708b)
+
+
+### 오브젝트 8400개
+- 평균 59 fps
+
+![image](https://github.com/LazoYoung/EcoDiver/assets/9482578/21f1df73-b6cc-4477-ae35-5bbaf8bbee9a)
+
+### 오브젝트 33400개
+- 평균 44 fps
+
+![image](https://github.com/LazoYoung/EcoDiver/assets/9482578/e377167a-a7bd-426e-9c79-39d151d2a52d)
