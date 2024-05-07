@@ -17,7 +17,8 @@ Culling 최적화는 플레이어의 시야를 벗어나는 오브젝트 전체�
 
 1. 빈 오브젝트를 만든다 (본 예시의 경우 `Misc > Culling`)
 2. `CullingOptimizer` 컴포넌트를 추가한다
-3. 이전 단계에서 추가했던 `CullingTarget`을 `Targets` 항목에 등록한다. (+ 버튼)
+3. 플레이어 시점 카메라를 `Camera` 항목에 추가한다
+4. 이전 단계에 추가했던 `CullingTarget`을 `Targets` 항목에 등록한다. (+ 버튼)
 
 ## 주의사항 / Caveat
 Culling 대상 오브젝트를 판별하는 연산은 오브젝트 수에 비례한다. <br>
