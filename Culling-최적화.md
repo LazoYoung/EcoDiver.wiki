@@ -20,7 +20,7 @@ Culling 최적화는 플레이어의 시야를 벗어나는 오브젝트 전체�
 3. 플레이어 시점 카메라를 `Camera` 항목에 추가한다
 4. 이전 단계에 추가했던 `CullingTarget`을 `Targets` 항목에 등록한다. (+ 버튼)
 
-> 게임을 시작하면 최적화 대상이 되는 오브젝트 갯수가 콘솔 화면에 표기된다.
+> 게임을 시작하면 최적화 대상 오브젝트(BoundingSphere) 갯수가 콘솔 화면에 표기된다.
 
 ![image](https://github.com/LazoYoung/EcoDiver/assets/9482578/9c8abd87-dbdc-4808-b34f-1aa8bbcd3cdf)
 
