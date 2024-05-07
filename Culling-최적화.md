@@ -24,6 +24,10 @@ Culling 최적화는 플레이어의 시야를 벗어나는 오브젝트 전체�
 
 ![image](https://github.com/LazoYoung/EcoDiver/assets/9482578/9c8abd87-dbdc-4808-b34f-1aa8bbcd3cdf)
 
+> `Display Markers` 옵션을 체크하면 오브젝트 Culling 여부를 육안으로 확인할 수 있다.
+
+![image](https://github.com/LazoYoung/EcoDiver/assets/9482578/57dd58fc-65d6-45fc-bf44-de2874da500f)
+
 ## 주의사항 / Caveat
 Culling 대상 오브젝트를 판별하는 연산은 오브젝트 수에 비례한다. <br>
 플레이어가 시야를 회전할 때 오브젝트가 깜빡거리는 현상을 제거하기 위해 연산 주기도 짧아야 한다. <br>
