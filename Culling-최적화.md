@@ -53,5 +53,6 @@ Culling 대상 오브젝트를 판별하는 연산은 오브젝트 수에 비례
 ![image](https://github.com/LazoYoung/EcoDiver/assets/9482578/e377167a-a7bd-426e-9c79-39d151d2a52d)
 
 ### 해결책
+- __렌더링 거리 옵션을 낮춘다__
 - 최적화가 불필요하거나 자식 오브젝트가 너무 많은 경우 CullingTarget에서 배제시킨다
-- 근본적인 해결책을 위해 CullingOptimizer v2 스크립트를 개발중
+- ~~근본적인 해결책을 위해 CullingOptimizer v2 스크립트를 개발중~~
